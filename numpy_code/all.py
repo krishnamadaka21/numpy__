@@ -1,0 +1,35 @@
+import numpy as np
+# arr=np.array([1,2,3])
+# print(arr)
+# print([[1,2],[3,4]]+[1,2])
+# print(np.array([[1,2],[3,4]])+np.array([[1],[2]]))
+# print(np.add(np.array([1,2]),np.array([3,4])))
+# a=np.arange(1,7).reshape(3,1,2)
+# print(a)
+# b=np.arange(1,5).reshape(1,4,1)
+# print(b)
+# print(a+b)
+# b = np.array([[10, 30],
+#               [20, 40]])
+
+# print(np.percentile(b, 50))             # ➜ 25.0 (all elements)
+# print(np.percentile(b, 75, axis=0))     # ➜ [15. 35.] (column-wise medians)
+# print(np.percentile(b, 50, axis=1))     # ➜ [20. 30.] (row-wise medians)
+
+import numpy as np
+
+x = np.array([1, 2, 3, 4])
+y = np.array([2, 4, 6, 8])
+# c_v=np.cov(x,x)
+# print(c_v)
+# print(np.var(x,ddof=1))
+# s_x=np.std(x,ddof=1)
+# print(s_x)
+# s_y=np.std(y,ddof=1)
+# print(s_y)
+# print(c_v[0,1])
+# print(c_v[0,1]/(s_x*s_y))
+# print(np.corrcoef(x,y))
+# print(np.resize(x,(2,2)))
+# print(x)
+# print(np.concatenate((x,y)))
